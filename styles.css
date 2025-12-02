@@ -105,8 +105,8 @@ button:hover {
   top: -0px;
   left: -0.5px;
   font-weight: bold;
-  color: #26dcbe;
-  font-size: 0.65em;
+  color: #0ba54b;
+  font-size: 0.95em;
   background-color: rgba(255, 255, 255, 0.9);
   padding: 1px 3px;
   border-radius: 3px;
@@ -154,7 +154,7 @@ button:hover {
   /* transform: scale(1.1); */
 }
 .cell.new-move-x {
-  color: #3fe7f3;
+  color: #22c8d4;
   font-weight: 900;
   /* text-shadow: 0 0 3px rgba(239, 68, 68, 0.5); */
   /* transform: scale(1.1); */
