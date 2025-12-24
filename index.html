@@ -1770,8 +1770,10 @@ function showValidationResult(errors, warnings) {
   if (errors.length === 0 && warnings.length === 0) {
     // 完全正确
     html += `<div class="validation-result validation-success">`;
-    html += `<strong>✓ 验证通过！请前往<a href="https://www.umu.cn/course/index#/groups/7187322/sessions/57840738/view" target="_blank">UMU平台</a>完成活动2问卷</strong><br>`;
-    html += `博弈树结构完整且正确，所有节点和连接关系都符合要求。`;
+    html += `<div class="success-animation">🎉 恭喜！博弈树构建完全正确！</div><br><br>`;
+    html += `<strong>验证通过！</strong><br>`;
+    html += `博弈树结构完整且正确，所有节点和连接关系都符合要求。<br><br>`;
+    html += `<button onclick="proceedToQuestions()" style="background-color: #10b981; padding: 12px 24px; font-size: 1.1em;">前往思考题页面</button>`;
     html += `</div>`;
   } else {
     // 有错误或警告，进行汇总
@@ -1828,6 +1830,15 @@ function showValidationResult(errors, warnings) {
 function closeValidationModal() {
   const modal = document.getElementById("validationModal");
   modal.style.display = "none";
+}
+
+// 前往思考题页面
+function proceedToQuestions() {
+  // 存储验证成功状态
+  localStorage.setItem('gameTreeValidated', 'true');
+  
+  // 跳转到思考题页面
+  window.location.href = 'questions.html';
 }
 
 // 点击模态框外部关闭
