@@ -1,3 +1,5 @@
+> 📦 本仓库已统一收纳至总仓 [ai-courseware](https://github.com/Andrew-Pei/ai-courseware)，新地址：<https://andrew-pei.github.io/ai-courseware/game_tree_construction/>。此仓库仅作历史存档，后续更新请到总仓的 `game_tree_construction/` 目录。
+
 # 井字棋博弈树构建 - 教学活动
 
 这是一个交互式的教学工具，用于帮助学生理解和构建井字棋（Tic-Tac-Toe）的博弈树。
